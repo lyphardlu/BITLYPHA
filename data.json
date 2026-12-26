@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-26 03:33 UTC",
+  "updated_at": "2026-12-26 10:42 UTC",
   "btc_mining_cost": "$72,150",
   "btc": {
-    "price": 49428.7,
+    "price": 49046.9,
     "dow_status": "Secondary Correction",
     "dow_signal": "空頭壓制",
     "support": 45650.0,
     "resistance": 51100.1,
-    "buy_target": 45633.91,
+    "buy_target": 45186.4,
     "sell_target": 64093.05,
     "wyckoff_phase": "PHASE B",
     "wyckoff_hint": "⚖️【高位回調】雖觸及 618 幾何支撐，但屬於自低位反彈後的回測，盈虧比不佳，建議暫時觀望。",
@@ -24,12 +24,12 @@
     }
   },
   "eth": {
-    "price": 1571.98,
+    "price": 1566.71,
     "dow_status": "Secondary Correction",
     "dow_signal": "空頭壓制",
     "support": 1536.59,
     "resistance": 1589.99,
-    "buy_target": 1431.53,
+    "buy_target": 1424.7,
     "sell_target": 2025.34,
     "wyckoff_phase": "PHASE B",
     "wyckoff_hint": "⚖️【高位回調】雖觸及 618 幾何支撐，但屬於自低位反彈後的回測，盈虧比不佳，建議暫時觀望。",
@@ -46,7 +46,7 @@
     }
   },
   "ethbtc": {
-    "price": 0.03151,
+    "price": 0.03142,
     "dow_status": "Primary Bull",
     "dow_signal": "SOS 強勢修復",
     "support": 0.02966,
@@ -68,12 +68,12 @@
     }
   },
   "sol": {
-    "price": 60.5,
+    "price": 59.81,
     "dow_status": "Secondary Correction",
     "dow_signal": "空頭壓制",
     "support": 56.49,
     "resistance": 61.59,
-    "buy_target": 55.64,
+    "buy_target": 54.86,
     "sell_target": 88.43,
     "wyckoff_phase": "PHASE B",
     "wyckoff_hint": "⚖️【高位回調】雖觸及 618 幾何支撐，但屬於自低位反彈後的回測，盈虧比不佳，建議暫時觀望。",
@@ -90,12 +90,12 @@
     }
   },
   "uni": {
-    "price": 4.424,
+    "price": 4.404,
     "dow_status": "Secondary Correction",
     "dow_signal": "空頭壓制",
     "support": 4.365,
     "resistance": 4.619,
-    "buy_target": 4.017,
+    "buy_target": 3.991,
     "sell_target": 7.159,
     "wyckoff_phase": "PHASE B",
     "wyckoff_hint": "⚖️【高位回調】雖觸及 618 幾何支撐，但屬於自低位反彈後的回測，盈虧比不佳，建議暫時觀望。",
@@ -112,12 +112,12 @@
     }
   },
   "ray": {
-    "price": 1.389,
+    "price": 1.348,
     "dow_status": "Secondary Correction",
     "dow_signal": "空頭壓制",
     "support": 1.305,
-    "resistance": 1.395,
-    "buy_target": 1.271,
+    "resistance": 1.379,
+    "buy_target": 1.23,
     "sell_target": 1.779,
     "wyckoff_phase": "PHASE B",
     "wyckoff_hint": "⚖️【高位回調】雖觸及 618 幾何支撐，但屬於自低位反彈後的回測，盈虧比不佳，建議暫時觀望。",
@@ -134,15 +134,15 @@
     }
   },
   "near": {
-    "price": 2.263,
+    "price": 2.225,
     "dow_status": "Secondary Correction",
     "dow_signal": "空頭壓制",
     "support": 2.12,
     "resistance": 2.464,
-    "buy_target": 2.015,
+    "buy_target": 1.977,
     "sell_target": 4.029,
     "wyckoff_phase": "PHASE C",
-    "wyckoff_hint": "🔥【強力買進】無供應測試 (No Supply)：賣壓枯竭，右側絕佳買點！。於 2.015 至 2.045 之間設定分批買單。",
+    "wyckoff_hint": "🔥【強力買進】無供應測試 (No Supply)：賣壓枯竭，右側絕佳買點！。於 1.977 至 2.007 之間設定分批買單。",
     "fib_236": 5.085,
     "fib_382": 4.501,
     "fib_500": 4.029,
@@ -156,12 +156,12 @@
     }
   },
   "zec": {
-    "price": 805.75,
+    "price": 801.19,
     "dow_status": "Secondary Correction",
     "dow_signal": "空頭壓制",
-    "support": 801.41,
+    "support": 722.02,
     "resistance": 817.9,
-    "buy_target": 694.97,
+    "buy_target": 689.98,
     "sell_target": 1142.86,
     "wyckoff_phase": "PHASE B",
     "wyckoff_hint": "⚖️【高位回調】雖觸及 618 幾何支撐，但屬於自低位反彈後的回測，盈虧比不佳，建議暫時觀望。",
@@ -178,11 +178,11 @@
     }
   },
   "mstr": {
-    "price": 65.9,
+    "price": 65.23,
     "mnav_multiple": "0.85x",
     "dow_status": "Secondary Correction",
     "dow_signal": "空頭壓制",
-    "buy_target": 59.14,
+    "buy_target": 58.47,
     "sell_target": 111.42,
     "wyckoff_phase": "DISCOUNT",
     "wyckoff_hint": "🚀【極度低估】mNAV 罕見跌破 1.0x 產生折價！絕對的黃金抄底坑！",
@@ -199,10 +199,10 @@
     }
   },
   "xcoin": {
-    "price": 98.01,
+    "price": 98.47,
     "dow_status": "Secondary Correction",
     "dow_signal": "空頭壓制",
-    "buy_target": 88.87,
+    "buy_target": 89.33,
     "sell_target": 146.51,
     "wyckoff_phase": "PHASE B",
     "wyckoff_hint": "⚖️【高位回調】雖觸及 618 幾何支撐，但屬於自低位反彈後的回測，盈虧比不佳，建議暫時觀望。",
@@ -219,13 +219,13 @@
     }
   },
   "xadbe": {
-    "price": 208.02,
+    "price": 207.65,
     "dow_status": "Secondary Correction",
     "dow_signal": "空頭壓制",
-    "buy_target": 196.45,
+    "buy_target": 196.08,
     "sell_target": 244.71,
     "wyckoff_phase": "PHASE C",
-    "wyckoff_hint": "🔥【強力買進】無供應測試 (No Supply)：賣壓枯竭，右側絕佳買點！。於 196.45 至 199.40 之間設定分批買單。",
+    "wyckoff_hint": "🔥【強力買進】無供應測試 (No Supply)：賣壓枯竭，右側絕佳買點！。於 196.08 至 199.02 之間設定分批買單。",
     "fib_236": 271.01,
     "fib_382": 256.47,
     "fib_500": 244.71,
@@ -239,10 +239,10 @@
     }
   },
   "xcrcl": {
-    "price": 47.91,
+    "price": 47.57,
     "dow_status": "Secondary Correction",
     "dow_signal": "空頭壓制",
-    "buy_target": 43.62,
+    "buy_target": 43.28,
     "sell_target": 71.25,
     "wyckoff_phase": "PHASE B",
     "wyckoff_hint": "⚖️【高位回調】雖觸及 618 幾何支撐，但屬於自低位反彈後的回測，盈虧比不佳，建議暫時觀望。",
